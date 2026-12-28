@@ -42,3 +42,4 @@ Early release (v0.1.0). Not affiliated with JASSO. No user or adoption claims ar
 
 ## License
 MIT. See LICENSE.
+Public beta
